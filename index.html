@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dokan Shop</title>
+    <link rel="icon" href="media/main-logo.png" />
+    <!-- Css -->
+    <link rel="stylesheet" href="styles/all.min.css" />
+    <link rel="stylesheet" href="styles/bootstrap.min.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;500;600;800&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary fw-semibold position-fixed w-100"
+      data-bs-theme="dark"
+    >
+      <div class="container px-lg-5">
+        <a class="navbar-brand fs-3" href="#"
+          ><i class="fa-solid fa-user-secret fs-1"></i> Dokan Shop</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link rounded-5 active"
+                aria-current="page"
+                href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rounded-5" href="#latest">Latest Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rounded-5" href="#deals">Top Deals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rounded-5" href="Login.html">Log In</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link rounded-5 dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Pages
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="About.html">About US</a></li>
+                <li><a class="dropdown-item" href="Men.html">Men's</a></li>
+                <li><a class="dropdown-item" href="Women.html">Women's</a></li>
+                <li><a class="dropdown-item" href="Kids.html">Kids's</a></li>
+                <li>
+                  <a class="dropdown-item" href="Accessories.html"
+                    >Accessories</a
+                  >
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="Contact.html">Contact Us</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- ------ -->
+    <!-- Home -->
+
+    <div
+      id="carouselExampleCaptions"
+      class="carousel slide overflow-hidden position-relative"
+      data-bs-ride="carousel"
+      data-bs-interval="2500"
+    >
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+      </div>
+      <div class="carousel-inner mt-5">
+        <div class="carousel-item active">
+          <img
+            src="media/Home/women-001.jpg"
+            class="d-block w-100"
+            alt="women's"
+          />
+          <div class="carousel-caption z-3">
+            <h5>Women's Fashion</h5>
+            <p class="fs-5 fw-light">
+              Some representative placeholder content for the first slide.
+            </p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="media/Home/men-001.jpg" class="d-block w-100" alt="men's" />
+          <div class="carousel-caption z-3">
+            <h5>Men's Fashion</h5>
+            <p class="fs-5 fw-light">
+              Some representative placeholder content for the second slide.
+            </p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="media/Home/kid-001.jpg" class="d-block w-100" alt="kid's" />
+          <div class="carousel-caption z-3">
+            <h5>Kids's Fashion</h5>
+            <p class="fs-5 fw-light">
+              Some representative placeholder content for the third slide.
+            </p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="media/Home/accessories-001.jpg"
+            class="d-block w-100"
+            alt="accessories"
+          />
+          <div class="carousel-caption z-3">
+            <h5>Accessories</h5>
+            <p class="fs-5 fw-light">
+              Some representative placeholder content for the third slide.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- ---- -->
+    <!-- Latest Products -->
+    <section id="latest" class="pt-5">
+      <div class="container px-lg-5">
+        <div class="text-center text-capitalize pt-5">
+          <h1 class="mb-3">Latest Products</h1>
+          <p class="fs-5">here , you can find our newest products</p>
+        </div>
+        <div class="row mx-auto">
+          <div
+            class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center align-items-center mt-5"
+          >
+            <div
+              class="item d-flex flex-column justify-content-center align-items-center"
+            >
+              <img
+                src="media/Home/women-01.jpg"
+                alt="Jacket"
+                class="w-100 object-fit-cover rounded-top-2"
+              />
+
+              <div
+                class="d-flex justify-content-around my-2 fs-4 align-items-center w-100"
+              >
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div
+                class="d-flex flex-column align-items-center p-2 text-center gap-2"
+              >
+                <h5 class="mb-1">New Green Jacket</h5>
+                <p class="mb-2">EGP 290.0</p>
+                <button type="button" class="btn btn-danger">
+                  <a href="Women.html"> See More</a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center align-items-center mt-5"
+          >
+            <div
+              class="item d-flex flex-column justify-content-center align-items-center"
+            >
+              <img
+                src="media/Home/men-01.jpg"
+                alt="Jacket"
+                class="w-100 object-fit-cover rounded-top"
+              />
+              <div
+                class="d-flex justify-content-around my-2 fs-4 align-items-center w-100"
+              >
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div
+                class="d-flex flex-column align-items-center p-2 gap-2 text-center"
+              >
+                <h5 class="mb-1">Classic Spring</h5>
+                <p class="mb-2">EGP 150.0</p>
+                <button type="button" class="btn btn-danger">
+                  <a href="Men.html"> See More</a>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center align-items-center mt-5"
+          >
+            <div
+              class="item d-flex flex-column justify-content-center align-items-center"
+            >
+              <img
+                src="media/Home/kid-01.jpg"
+                alt="Coat"
+                class="w-100 object-fit-cover rounded-top"
+              />
+              <div
+                class="d-flex justify-content-around my-2 fs-4 align-items-center w-100"
+              >
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div
+                class="d-flex flex-column align-items-center p-2 gap-2 text-center"
+              >
+                <h5 class="mb-1">School Collection</h5>
+                <p class="mb-2">EGP 295.0</p>
+                <button type="button" class="btn btn-danger">
+                  <a href="Kids.html"> See More</a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center align-items-center mt-5"
+          >
+            <div
+              class="item d-flex flex-column justify-content-center align-items-center"
+            >
+              <img
+                src="media/Home/accessories-01.jpg"
+                alt="accessories"
+                class="w-100 object-fit-cover rounded-top"
+              />
+              <div
+                class="d-flex justify-content-around my-2 fs-4 align-items-center w-100"
+              >
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div
+                class="d-flex flex-column align-items-center p-2 gap-2 text-center"
+              >
+                <h5 class="mb-1">Casual Blouse</h5>
+                <p class="mb-2">EGP 220.0</p>
+                <button type="button" class="btn btn-danger">
+                  <a href="Accessories.html"> See More</a>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------- -->
+    <!-- Dokan Shop Store -->
+    <section id="video">
+      <div class="container px-lg-5 py-5">
+        <div class="text-center text-capitalize mt-5 pt-5 pb-5">
+          <h1 class="mb-3">Dokan Shop Store</h1>
+          <p class="fs-5">this is our store in real, don't miss to visit us</p>
+        </div>
+
+        <div class="row mx-auto">
+          <video
+            muted
+            controls
+            poster="media/Home/accessories-001.jpg"
+            src="media/Home/videoplayback.mp4"
+            class="col-12"
+          ></video>
+        </div>
+      </div>
+    </section>
+    <!-- ---------------- -->
+    <!-- Top Deals -->
+    <section id="deals" class="mt-5 py-5">
+      <div class="container px-lg-5">
+        <div class="text-center text-capitalize pt-5">
+          <h1 class="mb-3">hot deals</h1>
+          <p class="fs-5">
+            searching for special things! you can find our latest deals here
+          </p>
+        </div>
+        <div class="row w-100 mx-auto">
+          <div
+            class="col-lg-4 col-md-6 col-12 mt-4 d-flex justify-content-center align-items-center position-relative"
+          >
+            <img src="media/Home/deal-02.jpg" alt="" class="w-100" />
+            <p
+              class="position-absolute text-white text-capitalize fs-1 w-75 opacity-0"
+            >
+              enjoy 50% discount on black friday
+            </p>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-12 mt-4 d-flex justify-content-center align-items-center position-relative"
+          >
+            <img src="media/Home/deal-03.jpg" alt="" class="w-100" />
+            <p
+              class="position-absolute text-white text-capitalize fs-1 w-75 opacity-0"
+            >
+              enjoy 50% discount on black friday
+            </p>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-12 mt-4 d-flex justify-content-center align-items-center position-relative"
+          >
+            <img src="media/Home/deal-07.jpg" alt="" class="w-100" />
+            <p
+              class="position-absolute text-white text-capitalize fs-1 w-75 opacity-0"
+            >
+              enjoy 50% discount on black friday
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- --------- -->
+    <!-- Feedback -->
+    <section id="feedback" class="py-5">
+      <div class="container px-lg-5">
+        <div class="text-center text-capitalize mt-5 pt-5 mb-5">
+          <h1 class="mb-3 pt-5">feedback</h1>
+          <p class="fs-5">
+            we will be very happy , if you subbmit you feedback for any other
+            special request
+          </p>
+        </div>
+        <div class="row">
+          <div
+            class="col-12 col-md-6 col-lg-8 d-flex flex-column px-3 px-lg-5 gap-3"
+          >
+            <input type="text" placeholder="Your Name" class="p-2" />
+            <input type="email" placeholder="Your Mail" class="p-2" />
+            <textarea
+              name=""
+              id=""
+              cols="30"
+              rows="10"
+              maxlength="300"
+              placeholder="Your Feedback"
+              class="p-2"
+            ></textarea>
+            <button type="button" class="btn btn-danger align-self-lg-end">
+              submit
+            </button>
+          </div>
+          <div class="col-12 col-md-6 col-lg-2 pt-5 pl-sm-5 text-center">
+            <div class="d-flex flex-column gap-5">
+              <div class="">
+                <h4 class="text-danger">Address:</h4>
+                <p>16.B ElMariotia, Faisal</p>
+              </div>
+              <div class="">
+                <h4 class="text-danger">Email:</h4>
+                <p>dokanshop@company.com</p>
+              </div>
+              <div class="">
+                <h4 class="text-danger">Mobile Phone:</h4>
+                <p>+20-11-195-544-63</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- -------- -->
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-3 mt-5">
+      <div class="container px-lg-5">
+        <div class="row border-1 border-bottom border-white">
+          <div class="col-lg-3 col-md-6 col-xs-12 text-center">
+            <i class="fas fa-user-secret fs-1 text-white"></i>
+            <a href="#home" class="fs-2">Dokan Shop</a>
+          </div>
+          <div class="text-center mt-3 col-lg-3 col-md-6 col-xs-12">
+            <h4 class="mb-4">Shopping &amp; Categories</h4>
+            <ul class="list-unstyled text-center d-flex flex-column gap-3">
+              <li>
+                <a href="menproduct.html" class="fw-light">Men's shopping</a>
+              </li>
+              <li>
+                <a href="womenproduct.html" class="fw-light"
+                  >Women's shopping</a
+                >
+              </li>
+              <li>
+                <a href="kidsproduct.html" class="fw-light">Kids's shopping</a>
+              </li>
+              <li>
+                <a href="accessories.html" class="fw-light">Accessories</a>
+              </li>
+            </ul>
+          </div>
+          <div class="text-center mt-3 col-lg-3 col-md-6 col-xs-12">
+            <h4 class="mb-4">Useful Links</h4>
+            <ul class="list-unstyled text-center d-flex flex-column gap-3">
+              <li><a href="index.html" class="fw-light">Home Page</a></li>
+              <li><a href="about-us.html" class="fw-light">About Us</a></li>
+              <li><a href="contact.html" class="fw-light">Contact</a></li>
+            </ul>
+          </div>
+          <div class="text-center mt-3 col-lg-3 col-md-6 col-xs-12">
+            <h4 class="mb-4">Help &amp; Information</h4>
+            <ul class="list-unstyled text-center d-flex flex-column gap-3">
+              <li><a href="#" class="fw-light">Help</a></li>
+              <li><a href="#" class="fw-light">FAQ'S</a></li>
+              <li><a href="#" class="fw-light">Track Your Shipping</a></li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="col-xs-12 mt-4 text-center d-flex flex-column justify-content-center align-items-center gap-3"
+        >
+          <span>Copyright © 2022 DokanShop Co., Ltd. All Rights Reserved.</span>
+          <div class="d-flex justify-content-center align-items-center gap-4">
+            <a href="https://www.facebook.com/" target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="https://twitter.com/" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="https://wsend.co/201119554463" target="_blank"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+            <a href="https://www.youtube.com/" target="_blank"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+          <span
+            class="clocktime bg-black text-danger px-4 fs-4 fw-light rounded-pill border border-5 border-white"
+            >12 : 51 : 28 AM</span
+          >
+        </div>
+      </div>
+    </footer>
+    <!-- ------ -->
+    <!-- script -->
+    <script src="scripts/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
